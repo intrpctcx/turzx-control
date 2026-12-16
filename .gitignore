@@ -1,0 +1,18 @@
+# Build output
+build/
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.zip
+
+# Personal settings (local paths)
+TurzxControl.ini
+
+# Editors
+.vs/
+.vscode/
+*.user
